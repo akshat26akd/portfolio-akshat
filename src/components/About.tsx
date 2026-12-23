@@ -2,7 +2,7 @@ import Section from "./Section";
 import Reveal from "./Reveal";
 
 const highlights = [
-  { value: "3+", label: "Years in DevOps" },
+  { value: "3.5+", label: "Years in DevOps" },
   { value: "25+", label: "Jenkins nodes managed" },
   { value: "40%", label: "Manual effort reduced" },
   { value: "35%", label: "Faster deployments" },
@@ -24,8 +24,9 @@ export default function About() {
               I&apos;m currently based in{" "}
               <span className="text-white">Bengaluru</span>, working as a{" "}
               <span className="text-white">DevOps Engineer at Aumovio India</span>{" "}
-              (formerly Continental), where I build and maintain CI/CD pipelines
-              and manage hybrid on-premise and AWS cloud infrastructure.
+              (formerly Continental Automotive), where I lead CI/CD and release
+              engineering for Japanese and Korean automotive OEM programs across
+              hybrid on-premise and AWS cloud infrastructure.
             </p>
             <p>
               I specialize in building and optimizing{" "}

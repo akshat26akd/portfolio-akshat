@@ -9,7 +9,7 @@ const inter = Inter({
   display: "swap",
 });
 
-const siteUrl = "https://portfolio-akshat.vercel.app";
+const siteUrl = "https://akshat26akd.netlify.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
